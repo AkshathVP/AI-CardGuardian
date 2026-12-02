@@ -1,4 +1,4 @@
-# 🛡️ CardGuardian AI
+#  CardGuardian AI
 
 **An AI-Powered Financial Protection & Benefit Activation Platform**  
 *"Every purchase protected. Every benefit activated. Every future decision made smarter."*
@@ -7,7 +7,7 @@ CardGuardian AI transforms passive credit card protections (Purchase Protection,
 
 ---
 
-## 🏗️ 4-Layer System Architecture
+##  4-Layer System Architecture
 
 1. **Layer 1 — Data Ingestion & Event Streaming:** Captures real-time card transaction webhooks (`POST /api/v1/transactions/ingest`) and publishes events to a Redis Stream.
 2. **Layer 2 — Core Rules, Benefit Engine & Digital Protection Twin:** Evaluates transactions against auditable, editable PostgreSQL rules cached in Redis, activates eligible protections, calculates deadline milestones, and initializes a Digital Protection Twin with a receipt/invoice vault.
@@ -19,7 +19,7 @@ CardGuardian AI transforms passive credit card protections (Purchase Protection,
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```text
 cardguardian-ai/
